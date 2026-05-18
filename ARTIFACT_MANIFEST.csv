@@ -1,0 +1,28 @@
+artifact_type,description,path,exists,phase,report_section,notes
+dataset_figure,Real CelebA sample grid,results/data/real_samples_grid.png,yes,Phase 1,Dataset/preprocessing,Real dataset smoke output
+debug_figure,Untrained generator samples,results/debug/fake_before_training.png,yes,Phase 3,Pre-training smoke,Smoke/debug only
+debug_text,Model summary,results/debug/model_summary.txt,yes,Phase 3,Architecture,Smoke-test summary
+source,StyleGAN-v1-lite architecture source,stylegan_model.py,yes,Phase 2,Architecture,Code asset
+run_config,StyleGAN smoke config snapshot,runs/debug_train_smoke/config_snapshot.json,yes,Phase 4,Methods/hyperparameters,Report table must match this for smoke run
+training_log,StyleGAN smoke train log,runs/debug_train_smoke/train_log.json,yes,Phase 4,Training logs,Smoke/debug only
+latent,Fixed latent tensor,runs/debug_train_smoke/z_fixed.pt,yes,Phase 4,Training progression,Use same z_fixed for progression
+checkpoint,StyleGAN latest smoke checkpoint,runs/debug_train_smoke/checkpoints/latest.pt,yes,Phase 4,Reproducibility,Smoke/debug checkpoint
+figure,Fixed-z progression,runs/debug_train_smoke/figures/epoch_progression_fixed_z.png,yes,Phase 5,Training progression,Smoke/debug only
+figure,Random final grid,runs/debug_train_smoke/figures/random_grid_final.png,yes,Phase 5,Random samples,Smoke/debug only
+figure,W-space interpolation,runs/debug_train_smoke/figures/w_interpolation.png,yes,Phase 5,W-space interpolation,Smoke/debug only
+figure,Style mixing grid,runs/debug_train_smoke/figures/style_mixing_grid.png,yes,Phase 5,Style mixing,Smoke/debug only
+figure,Truncation comparison,runs/debug_train_smoke/figures/truncation_comparison.png,yes,Phase 5,Truncation,Smoke/debug only
+figure,Noise ablation,runs/debug_train_smoke/figures/noise_ablation.png,no,Phase 5,Optional noise ablation,Optional and not generated
+metric_figure,Loss curves,runs/debug_train_smoke/metrics/loss_curves.png,yes,Phase 6,Loss curves,Smoke/debug only
+metric_figure,FID curve,runs/debug_train_smoke/metrics/fid_curve.png,yes,Phase 6,FID curve,Debug FID only
+metric_table,Metrics summary,runs/debug_train_smoke/metrics/metrics_summary.csv,yes,Phase 6,Metrics table,Uses 64-image debug FID
+metric_images,FID real individual images,runs/debug_train_smoke/metrics/fid_real/,yes,Phase 6,FID method,Individual images, not grid
+metric_images,FID fake images step 5,runs/debug_train_smoke/metrics/fid_fake_step_5/,yes,Phase 6,FID method,Individual images, not grid
+metric_images,FID fake images step 6,runs/debug_train_smoke/metrics/fid_fake_step_6/,yes,Phase 6,FID method,Individual images, not grid
+baseline_config,DCGAN smoke config snapshot,runs/dcgan_debug_smoke/config_snapshot.json,yes,Phase 7,DCGAN baseline,Smoke/debug only
+baseline_log,DCGAN smoke train log,runs/dcgan_debug_smoke/train_log.json,yes,Phase 7,DCGAN baseline,Smoke/debug only
+baseline_checkpoint,DCGAN latest smoke checkpoint,runs/dcgan_debug_smoke/checkpoints/latest.pt,yes,Phase 7,DCGAN baseline,Smoke/debug checkpoint
+baseline_figure,DCGAN random grid,runs/dcgan_debug_smoke/figures/dcgan_random_grid.png,yes,Phase 7,DCGAN baseline,Smoke/debug only
+baseline_figure,StyleGAN vs DCGAN grid,runs/dcgan_debug_smoke/figures/stylegan_vs_dcgan_grid.png,yes,Phase 7,DCGAN baseline,Qualitative smoke comparison
+baseline_table,Baseline comparison CSV,runs/dcgan_debug_smoke/metrics/baseline_comparison.csv,yes,Phase 7,DCGAN baseline,DCGAN FID not_computed
+final_run,Suggested final StyleGAN run,runs/celeba64_styleganlite_seed42_final/,no,Phase 8,Final results,Run only if compute allows

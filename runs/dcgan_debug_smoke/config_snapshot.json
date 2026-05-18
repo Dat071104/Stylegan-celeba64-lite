@@ -1,0 +1,7 @@
+{
+  "run_name": "dcgan_debug_smoke",
+  "total_steps": 5,
+  "batch_size": 8,
+  "z_dim": 100,
+  "model": "DCGAN"
+}

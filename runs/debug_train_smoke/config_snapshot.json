@@ -1,0 +1,16 @@
+{
+  "data_root": "data/celeba",
+  "total_steps": 5,
+  "batch_size": 4,
+  "z_dim": 512,
+  "w_dim": 512,
+  "lr_g": 0.0001,
+  "lr_d": 0.0001,
+  "betas": [
+    0.0,
+    0.99
+  ],
+  "gp_lambda": 10.0,
+  "n_critic": 1,
+  "seed": 42
+}

@@ -1,0 +1,14 @@
+{
+  "run_dir": "runs/debug_train_smoke",
+  "checkpoints_evaluated": [
+    5,
+    6
+  ],
+  "fid_num_images": 64,
+  "debug_flag": true,
+  "outputs": {
+    "loss_curves": "runs/debug_train_smoke\\metrics\\loss_curves.png",
+    "metrics_csv": "runs/debug_train_smoke\\metrics\\metrics_summary.csv",
+    "fid_real_dir": "runs/debug_train_smoke\\metrics\\fid_real"
+  }
+}

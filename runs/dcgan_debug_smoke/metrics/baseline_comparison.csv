@@ -1,0 +1,3 @@
+model,run_dir,checkpoint_step,training_budget_steps,fid,fid_num_images,debug,notes
+StyleGAN-v1-lite,runs/debug_train_smoke,7,7,401.0238952636719,64,True,From phase 6 evaluation
+DCGAN,runs/dcgan_debug_smoke,5,5,,,,not_computed

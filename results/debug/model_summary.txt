@@ -1,0 +1,10 @@
+device: cuda
+Generator class name: Generator
+Discriminator class name: Discriminator
+Generator parameter count: 16895683
+Discriminator parameter count: 9416257
+fake shape: (4, 3, 64, 64)
+fake min/max: -1.0000 / 1.0000
+D(fake) shape: (4, 1)
+gradient penalty value: 0.8161
+smoke test status: PASS

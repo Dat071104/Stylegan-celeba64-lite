@@ -1,0 +1,48 @@
+﻿# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# Environments
+.venv/
+venv/
+env/
+ENV/
+.conda/
+*.egg-info/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Secrets / tokens
+.kaggle/
+kaggle.json
+access_token
+*.env
+.env
+
+# Raw dataset
+data/
+*.zip
+*.tar
+*.tar.gz
+*.7z
+*.rar
+
+# Large model checkpoints
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# Keep generated report artifacts/logs/figures in runs/ and results/
+# But checkpoint files inside runs/ are ignored by *.pt above.
+
+!data/.gitkeep

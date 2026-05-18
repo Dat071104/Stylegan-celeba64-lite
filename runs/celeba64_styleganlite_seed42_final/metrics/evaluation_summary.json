@@ -1,0 +1,20 @@
+{
+  "run_dir": "runs/celeba64_styleganlite_seed42_final",
+  "checkpoints_evaluated": [
+    5000,
+    10000,
+    15000,
+    20000,
+    25000,
+    30000,
+    35000,
+    40000
+  ],
+  "fid_num_images": 5000,
+  "debug_flag": false,
+  "outputs": {
+    "loss_curves": "runs/celeba64_styleganlite_seed42_final\\metrics\\loss_curves.png",
+    "metrics_csv": "runs/celeba64_styleganlite_seed42_final\\metrics\\metrics_summary.csv",
+    "fid_real_dir": "runs/celeba64_styleganlite_seed42_final\\metrics\\fid_real"
+  }
+}
